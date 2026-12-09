@@ -1,3 +1,0 @@
-"id.exposure","id.outcome","outcome","exposure","method","Q","Q_df","Q_pval"
-"GCST90319877","ebi-a-GCST009541","Heart Failure (ebi-a-GCST009541)","Liver Cirrhosis (GCST90319877)","MR Egger",32.1557958920103,10,0.000377186134780324
-"GCST90319877","ebi-a-GCST009541","Heart Failure (ebi-a-GCST009541)","Liver Cirrhosis (GCST90319877)","Inverse variance weighted",40.0381951024892,11,3.52409834008876e-05
