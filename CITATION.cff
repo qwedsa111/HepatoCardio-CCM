@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these analysis scripts or summary tables, please cite this repository."
+title: "HepatoCardio-CCM: Cross-Organ Transcriptomics, Bidirectional Mendelian Randomization, and Single-Cell Ligand-Receptor Profiling of the Liver-Heart Axis"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Tiantian
+    affiliation: "Department of Cardiothoracic Surgery, The Third Affiliated Hospital of Sun Yat-sen University, Guangzhou, Guangdong, China"
+  - family-names: Sui
+    given-names: Xin
+    affiliation: "Department of Surgical Intensive Care, The Third Affiliated Hospital of Sun Yat-sen University, Guangzhou, Guangdong, China"
+  - family-names: Yi
+    given-names: Huimin
+    affiliation: "Department of Surgical Intensive Care, The Third Affiliated Hospital of Sun Yat-sen University, Guangzhou, Guangdong, China"
+repository-code: "https://github.com/qwedsa111/HepatoCardio-CCM"
+license: MIT
+date-released: "2026-12-09"
