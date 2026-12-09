@@ -1,0 +1,3 @@
+"Direction","n_SNPs","Mean_F","Min_F","IVW_Cochran_Q_pval","Egger_Intercept_pval","Steiger_Correct_Dir","Steiger_pval"
+"Cirrhosis -> Heart Failure",12,77.64,31.19,3.52409834008876e-05,0.148494516016367,TRUE,2.57787675489342e-44
+"Heart Failure -> Cirrhosis",10,43.13,30.89,0.000568426870871936,0.531411707216281,TRUE,6.82793455147189e-38

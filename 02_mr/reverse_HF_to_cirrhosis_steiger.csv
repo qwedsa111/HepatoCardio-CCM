@@ -1,0 +1,2 @@
+"id.exposure","id.outcome","exposure","outcome","snp_r2.exposure","snp_r2.outcome","correct_causal_direction","steiger_pval"
+"ebi-a-GCST009541","GCST90319877","Heart Failure (ebi-a-GCST009541)","Liver Cirrhosis (GCST90319877)",0.00044064001895962,1.94594052769278e-05,TRUE,6.82793455147189e-38
